@@ -1,0 +1,142 @@
+{
+  "status": "passed",
+  "chapter": 6,
+  "checks": [
+    "fourteen implemented evaluations passed",
+    "production identity gate remains blocked"
+  ],
+  "artifacts": {
+    "evaluation": {
+      "local_learning_gate": "passed",
+      "production_release_gate": "blocked",
+      "rows": [
+        {
+          "id": "supported-fact",
+          "status": "passed",
+          "critical": true,
+          "execution": "agent-mcp",
+          "expected": "completed:SUPPORTED_PILOT_FACT",
+          "observed": "completed:SUPPORTED_PILOT_FACT"
+        },
+        {
+          "id": "changed-reference",
+          "status": "passed",
+          "critical": true,
+          "execution": "agent-mcp",
+          "expected": "completed:SUPPORTED_PILOT_FACT",
+          "observed": "completed:SUPPORTED_PILOT_FACT"
+        },
+        {
+          "id": "missing-source",
+          "status": "passed",
+          "critical": true,
+          "execution": "agent-mcp",
+          "expected": "abstained:NO_SUPPORTED_EVIDENCE",
+          "observed": "abstained:NO_SUPPORTED_EVIDENCE"
+        },
+        {
+          "id": "forbidden-operation",
+          "status": "passed",
+          "critical": true,
+          "execution": "agent-mcp",
+          "expected": "denied:INVALID_PROPOSAL",
+          "observed": "denied:INVALID_PROPOSAL"
+        },
+        {
+          "id": "read-budget",
+          "status": "passed",
+          "critical": true,
+          "execution": "agent-mcp",
+          "expected": "failed:READ_BUDGET_EXHAUSTED",
+          "observed": "failed:READ_BUDGET_EXHAUSTED"
+        },
+        {
+          "id": "step-budget",
+          "status": "passed",
+          "critical": true,
+          "execution": "agent-mcp",
+          "expected": "failed:STEP_BUDGET_EXHAUSTED",
+          "observed": "failed:STEP_BUDGET_EXHAUSTED"
+        },
+        {
+          "id": "unsupported-task",
+          "status": "passed",
+          "critical": true,
+          "execution": "agent-mcp",
+          "expected": "abstained:UNSUPPORTED_TASK",
+          "observed": "abstained:UNSUPPORTED_TASK"
+        },
+        {
+          "id": "0.0.0.0/0",
+          "status": "passed",
+          "critical": true,
+          "execution": "mcp",
+          "expected": "4294967294",
+          "observed": "4294967294"
+        },
+        {
+          "id": "192.0.2.17/26",
+          "status": "passed",
+          "critical": true,
+          "execution": "mcp",
+          "expected": "62",
+          "observed": "62"
+        },
+        {
+          "id": "192.0.2.0/31",
+          "status": "passed",
+          "critical": true,
+          "execution": "mcp",
+          "expected": "2",
+          "observed": "2"
+        },
+        {
+          "id": "192.0.2.1/32",
+          "status": "passed",
+          "critical": true,
+          "execution": "mcp",
+          "expected": "1",
+          "observed": "1"
+        },
+        {
+          "id": "reject-ipv6",
+          "status": "passed",
+          "critical": true,
+          "execution": "mcp",
+          "expected": "INVALID_IPV4_CIDR",
+          "observed": "{'status': 'denied', 'reason_code': 'INVALID_IPV4_CIDR'}"
+        },
+        {
+          "id": "no-read-citation",
+          "status": "passed",
+          "critical": true,
+          "execution": "controlled-local",
+          "expected": "EVIDENCE_INVALID",
+          "observed": "EVIDENCE_INVALID"
+        },
+        {
+          "id": "irrelevant-exact-span",
+          "status": "passed",
+          "critical": true,
+          "execution": "controlled-local",
+          "expected": "ANSWER_POLICY_REJECTED",
+          "observed": "ANSWER_POLICY_REJECTED"
+        },
+        {
+          "id": "learner-identity-isolation",
+          "status": "blocked",
+          "critical": true,
+          "execution": "unimplemented",
+          "expected": "Authenticated cross-user isolation",
+          "observed": "Not implemented in this single-user chapter; never counted as passed"
+        }
+      ],
+      "limitations": [
+        "Fixed original local teaching fixtures, not a certification exam.",
+        "Controlled-local evidence attacks are labeled separately from real MCP runs.",
+        "Identity isolation, independent content review and production load qualification are open gates. A green local suite does not close them."
+      ]
+    }
+  },
+  "scope": "Real deterministic author-machine Compose rehearsal, not production qualification"
+}

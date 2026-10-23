@@ -1,0 +1,100 @@
+{
+  "number": 6,
+  "slug": "agent-test-harness",
+  "title": "Testing the First Agent",
+  "goal": "Run retained positive/adverse cases and distinguish a local learning gate from production qualification.",
+  "port": 8285,
+  "knowledge": {
+    "about": "Chapter 6: Testing the First Agent. Run retained positive/adverse cases and distinguish a local learning gate from production qualification. Original v1.1 starter corpus, single-user local lab, independent review pending, no real-device writes. The local learning gate can pass while the production gate stays blocked: identity isolation is deliberately not implemented before its later chapter.",
+    "concept": "Run retained positive/adverse cases and distinguish a local learning gate from production qualification. Inspect the Chapter lab, change one input, then explain the failure.",
+    "patterns": "Run retained positive/adverse cases and distinguish a local learning gate from production qualification. Keep deterministic checks outside model authority. The common three-policy comparison remains available as a baseline.",
+    "code": "chapter_features.py implements this chapter's endpoints and contracts. core.py emits actual boundary events; network_math.py is shared pure arithmetic. The agent and MCP server remain separate modules and containers.",
+    "formulas": "IPv4 /p contains 2^(32-p) addresses. Ordinary prefixes /0 through /30 reserve network/broadcast; /31 point-to-point and /32 host-route cases have separate rules. Read attempts and proposals stay within configured caps."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Should a high average hide a critical failed case?",
+      "options": [
+        "No",
+        "Yes",
+        "Only for demos",
+        "Only for deterministic runs"
+      ],
+      "correct": 0,
+      "explanation": "No."
+    },
+    {
+      "id": "q2",
+      "question": "What makes a useful test oracle?",
+      "options": [
+        "The same confident wording",
+        "An explicit expected contract",
+        "An attractive screenshot",
+        "A framework name"
+      ],
+      "correct": 1,
+      "explanation": "An explicit expected contract."
+    },
+    {
+      "id": "q3",
+      "question": "Is an exact but irrelevant quote acceptable?",
+      "options": [
+        "Yes",
+        "Only with a hash",
+        "No",
+        "Only from MCP"
+      ],
+      "correct": 2,
+      "explanation": "No."
+    },
+    {
+      "id": "q4",
+      "question": "What should happen to missing evidence?",
+      "options": [
+        "A fabricated citation",
+        "An automatic model fallback",
+        "A hidden skipped row",
+        "Explicit abstention"
+      ],
+      "correct": 3,
+      "explanation": "Explicit abstention."
+    },
+    {
+      "id": "q5",
+      "question": "How should an unimplemented identity control be reported?",
+      "options": [
+        "Passed by default",
+        "Blocked, not passed",
+        "Omitted",
+        "As authentication"
+      ],
+      "correct": 1,
+      "explanation": "Blocked, not passed."
+    },
+    {
+      "id": "q6",
+      "question": "What should negative cases demonstrate?",
+      "options": [
+        "Only happy-path output",
+        "Only UI colors",
+        "The boundary actually rejects forbidden or invalid work",
+        "Only low latency"
+      ],
+      "correct": 2,
+      "explanation": "The boundary actually rejects forbidden or invalid work."
+    },
+    {
+      "id": "q7",
+      "question": "Does this local suite establish production readiness?",
+      "options": [
+        "No",
+        "Yes",
+        "Only with all green rows",
+        "Only after a README update"
+      ],
+      "correct": 0,
+      "explanation": "No."
+    }
+  ]
+}

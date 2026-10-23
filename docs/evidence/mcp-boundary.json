@@ -1,0 +1,1 @@
+{"status": "passed", "checks": ["native MCP revalidates an invalid prefix", "native MCP rejects undeclared tools"]}
